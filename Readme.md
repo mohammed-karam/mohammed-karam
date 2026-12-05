@@ -92,8 +92,6 @@ Flutter · Jetpack Compose · BLoC/Cubit · MVVM
 
 <img width="100%" src="./assets/github-stats.svg" alt="GitHub contributions, current streak, longest streak and top languages" />
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=mohammed-karam&bg_color=0D1117&color=2DD4BF&line=2DD4BF&point=FFFFFF&area=true&hide_border=true" alt="Contribution activity graph" />
-
 </div>
 
 ## 📜 Education & certifications
