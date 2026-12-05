@@ -73,7 +73,7 @@ I'm a **Computer Engineering student** (92.8% overall, ranked **3rd in my depart
 
 | Contest | Result |
 |---------|--------|
-| **ECPC 2026 Finals** | 🏁 114th / 350 teams nationwide |
+| **ECPC 2026 Finals** | 🏁 Qualified to ACPC |
 | **ECPC 2026 Qualifications** | 🥇 1st among Tanta University · 10th / 400 overall |
 | **ECPC 2025 Qualifications** | 🥈 4th among Tanta University · 42nd / 200 overall (*Debuggers*) |
 | **NUCPA** | 89th / 165 teams (*Submit & Pray*) |
