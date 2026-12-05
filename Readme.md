@@ -21,7 +21,7 @@
 I'm a **Computer Engineering student** (92.8% overall, ranked **3rd in my department** across 5 consecutive years) specializing in **native Android** and **cross-platform Flutter** development. I build high-performance apps with solid state management, **Clean Architecture**, and RESTful API integrations, and I sharpen my problem-solving through competitive programming.
 
 - 🏆 **Codeforces Specialist** (max rating 1450), **1,900+** problems solved
-- 🥇 **ECPC 2026**: 1st among 28 Tanta University teams, **10th of 400** in qualifications, **114th of 350** in the finals
+- 🥇 **ECPC 2026**: 1st among 28 Tanta University teams, **10th of 400** in qualifications, entered the ECPC finals and QUALIFIED TO ACPC ❤
 - 👨‍🏫 **Tech Lead @ ICPC Tanta**: built a 2-year curriculum for 100+ members and led 15+ training sessions
 - 📱 Shipped apps with **Flutter (BLoC/Cubit)**, **Kotlin + Jetpack Compose (MVVM)**, and **Room DB**
 
