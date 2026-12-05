@@ -72,9 +72,9 @@ def render(days, languages, today):
     current, longest = streaks(days, today)
     total = sum(days.values())
     out = [
-        '<svg xmlns="http://www.w3.org/2000/svg" width="840" height="260" viewBox="0 0 840 260" '
+        '<svg xmlns="http://www.w3.org/2000/svg" width="840" height="420" viewBox="0 0 840 420" '
         'font-family="Segoe UI, Ubuntu, sans-serif" text-anchor="middle">',
-        '<rect width="840" height="260" rx="10" fill="#0D1117"/>',
+        '<rect width="840" height="420" rx="10" fill="#0D1117"/>',
     ]
 
     def text(x, y, value, size, color="#C9D1D9", anchor="middle"):
@@ -96,7 +96,18 @@ def render(days, languages, today):
         out.append(f'<rect x="{x + 125}" y="{y - 9}" width="180" height="8" rx="4" fill="#21262D"/>')
         out.append(f'<rect x="{x + 125}" y="{y - 9}" width="{180 * n / size:.1f}" height="8" rx="4" fill="#2DD4BF"/>')
         text(x + 360, y, f"{100 * n / size:.1f}%", 13, anchor="end")
-    text(420, 248, f"Updated {today:%d %b %Y}", 11, "#8B949E")
+    text(40, 270, "Contributions, last 30 days", 15, "#2DD4BF", "start")
+    recent = [days.get(today - dt.timedelta(k), 0) for k in range(29, -1, -1)]
+    peak = max(recent) or 1
+    for i, n in enumerate(recent):
+        height = max(90 * n / peak, 2)
+        color = "#2DD4BF" if n else "#21262D"
+        out.append(f'<rect x="{42 + i * 25.4:.1f}" y="{380 - height:.1f}" width="18" '
+                   f'height="{height:.1f}" rx="2" fill="{color}"/>')
+    text(40, 398, f"{today - dt.timedelta(29):%d %b}", 11, "#8B949E", "start")
+    text(800, 398, f"{today:%d %b}", 11, "#8B949E", "end")
+    text(800, 270, f"Best day: {max(recent)}", 11, "#8B949E", "end")
+    text(420, 412, f"Updated {today:%d %b %Y}", 11, "#8B949E")
     return "\n".join(out + ["</svg>"])
 
 
